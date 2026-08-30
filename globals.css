@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  @apply bg-base-950 text-slate-100 antialiased;
+  background: radial-gradient(circle at 50% 0%, #0f1722 0%, #05070a 60%);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-base-700 rounded-full;
+}
+
+.glass-panel {
+  @apply bg-base-900/60 border border-white/5 backdrop-blur-xl rounded-2xl;
+}
+
+/* Respect device safe areas on notched/gesture-nav tablets and phones */
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.safe-top {
+  padding-top: env(safe-area-inset-top);
+}
